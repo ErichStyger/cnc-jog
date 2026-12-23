@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "CNC-Jog")
-		(date "2026-12-02")
-		(rev "v0.1")
+		(date "2026-12-23")
+		(rev "v0.2")
 		(company "Hochschule Luzern")
 		(comment 1 "Erich Styger")
 	)
@@ -4894,10 +4894,10 @@
 		)
 		(uuid "bde9692d-0605-4d7e-9a92-61a4d7058a4d")
 	)
-	(text_box "Open:\n- rotate rotary by 45 degrees\n- more LEDs for rotary switch, have them better grouped\n- OLED connector: add description to the other side\n- PCB Ränder etwas kleiner\n- 2 additional mounting holes\n- new rotary encoder"
+	(text_box "Open:\n- PCB Ränder etwas kleiner\n- 2 additional mounting holes\n- new rotary encoder"
 		(exclude_from_sim no)
 		(at 18.415 74.93 0)
-		(size 74.295 57.15)
+		(size 42.291 17.78)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
