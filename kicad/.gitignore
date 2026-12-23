@@ -2,7 +2,7 @@
 *.rpt
 
 # CPL data generated from PCB
-*.pos
+#*.pos
 
 # KiCAD backup
 *.bak
@@ -16,11 +16,11 @@ _saved_*
 
 # BOM plugin output
 *.csv.tmp
-*.csv
-*.xml
+#*.csv
+#*.xml
 
 # Gerbers
-*.gbr
+#*.gbr
 
 # Drill files
 *.drl
@@ -32,11 +32,12 @@ fp-info-cache
 _autosave-*
 
 #gerber output folder
-output/*
+#output/*
 
 # lock files
 *.lck
 
-*auto_saved_files*
-*backups/
+#*auto_saved_files*
+/cnc-jog-backups/
+
 

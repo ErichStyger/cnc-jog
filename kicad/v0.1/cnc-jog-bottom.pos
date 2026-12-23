@@ -1,0 +1,9 @@
+### Footprint positions - created on 2026-12-04T07:40:50+0100 ###
+### Printed by KiCad version 9.0.7
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                Package                                    PosX       PosY       Rot  Side
+H5        Logo_HSLU          Hochschule_Luzern_New                   99.9500   -72.3300  180.0000  bottom
+J4        Conn_01x04         PinSocket_1x04_P2.54mm_Vertical_OLED    98.2750  -109.7250   90.0000  bottom
+SW2       Adafruit_ANO_5001  Adafruit_ANO_5001                       54.0500   -93.7500  180.0000  bottom
+## End
