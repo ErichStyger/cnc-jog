@@ -6696,6 +6696,15 @@
 				(hide yes)
 			)
 		)
+		(property "MFR#" "20021121-00010C4LF "
+			(at 35.56 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e33daf0f-dd78-4f0b-ac17-dece0ce30626")
 		)
@@ -8324,6 +8333,15 @@
 			)
 		)
 		(property "Description" "ANO navigation encoder with five buttons and two separate commons, Adafruit 5001"
+			(at 250.19 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "mouser#" "485-5001"
 			(at 250.19 144.78 0)
 			(effects
 				(font

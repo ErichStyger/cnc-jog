@@ -7545,6 +7545,24 @@
 				(hide yes)
 			)
 		)
+		(property "MFR#" "W25Q128JVSIM "
+			(at 181.61 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "mouser#" "454-W25Q128JVSIM "
+			(at 181.61 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "92518052-99e8-46d3-8347-e7840f49e921")
 		)
@@ -8363,6 +8381,24 @@
 			)
 		)
 		(property "Description" "10pin 1.27pitch SWD/JTAG Header"
+			(at 151.13 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFR#" "Amphenol FCI 20021121-00010C4LF "
+			(at 151.13 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "mouser#" "649-202112100010C4LF"
 			(at 151.13 128.27 0)
 			(effects
 				(font
@@ -9665,6 +9701,24 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 273.05 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFR#" "VLMB1300-GS08 "
+			(at 273.05 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "mouser#" "78-VLMB1300-GS08"
 			(at 273.05 123.19 0)
 			(effects
 				(font
