@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "McuOnEclipse")(type "KiCad")(uri "${MCUONECLIPSE}/symbols/McuOnEclipse.kicad_sym")(options "")(descr ""))
+  (lib (name "marbastlib")(type "KiCad")(uri "${KIPRJMOD}/library/marbastlib-mx.kicad_sym")(options "")(descr ""))
+  (lib (name "ano-5001")(type "KiCad")(uri "${KIPRJMOD}/library-ANO-5001/Adafruit_ANO_5001.kicad_sym")(options "")(descr ""))
+)
