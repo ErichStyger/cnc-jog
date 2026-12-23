@@ -46,5 +46,16 @@ I use it for my Carbide3D Shapeoko CNC, but it can work with any machine using k
   - fixed rotary switch footprint (rotated by 45 degrees)
   - smaller PCB
 
+## BOM
+The project contains a subfolder for the PCB version which inludes a BOM as `.csv` file.
+On top of that, you will need the following:
+- 1x OLED (128x64) display you can find on Aliexpress and others. Search for '128x64 IIC OLED display SSD1306'. Make sure the pins are in following order: VCC, GND, SCL, SDA (check pictures in the 'images' folder').
+- 12x CherryMX compatible switches. I'm using the following from Adafruit: https://www.adafruit.com/product/4955 (Kailh Mechanical Key Switches - Clicky White - 10 pack - Cherry MX White Compatible)
+- 12x Key-Caps, for example:
+  - Clear translucent: https://www.adafruit.com/product/5068
+  - Blue translucent: https://www.adafruit.com/product/5014
+  - Smoke translucent: https://www.adafruit.com/product/5008
+  - Relegendable: https://www.adafruit.com/product/5039
+
 Happy controlling :-)
 Erich
