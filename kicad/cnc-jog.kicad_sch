@@ -4894,7 +4894,7 @@
 		)
 		(uuid "bde9692d-0605-4d7e-9a92-61a4d7058a4d")
 	)
-	(text_box "Open:\n- rotate rotary by 45 degrees\n- bigger diodes for keyboard matrix\n- 0603 capacitor for LEDs\n- more LEDs for rotary switch, have them better grouped\n- OLED connector: add description to the other side\n- Bessere Pin 1 Marker für WS2812B\n- PCB Ränder etwas kleiner\n- 2 additional mounting holes"
+	(text_box "Open:\n- rotate rotary by 45 degrees\n- more LEDs for rotary switch, have them better grouped\n- OLED connector: add description to the other side\n- PCB Ränder etwas kleiner\n- 2 additional mounting holes\n- new rotary encoder"
 		(exclude_from_sim no)
 		(at 18.415 74.93 0)
 		(size 74.295 57.15)
