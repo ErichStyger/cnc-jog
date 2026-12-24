@@ -1,0 +1,3 @@
+[submodule "firmware/Pico_JogCNC/McuLib"]
+	path = firmware/Pico_JogCNC/McuLib
+	url = https://github.com/ErichStyger/McuLib.git
