@@ -7,6 +7,8 @@ It features 12 Cherry MX compatible keys, a rotational encoder with navigation s
 
 I use it for my Carbide3D Shapeoko CNC, but it can work with any machine using keyboard shortcuts.
 
+See my blog post: https://mcuoneclipse.com/2026/12/24/controlling-cnc-with-a-usb-hid-keyboard-jog-pendant/
+
 ## Features
 - open design with KiCad and open firmware implemented in C (CMake, VS Code)
 - RP2040 implents a USB HID Keyoard plus USB CDC
