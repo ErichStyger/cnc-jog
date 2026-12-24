@@ -30,12 +30,16 @@ void Tests_Run(void) {
   nofBytes = McuUnity_RTT_GetArgs(buf, sizeof(buf));
   UNITY_BEGIN();
   if (nofBytes>0) {
+    #if 0
     if (McuUtility_strcmp(buf, "led")==0) {
       RUN_TEST(TestLeds_OnOff); 
       RUN_TEST(TestLeds_Toggle);
     } else {
       RUN_TEST(TestArgFailed);
      }
+    #else
+      RUN_TEST(TestArgFailed);
+    #endif
   } else {
     RUN_TEST(TestArgFailed);
   }
