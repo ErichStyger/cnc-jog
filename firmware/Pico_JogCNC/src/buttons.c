@@ -27,11 +27,11 @@ typedef struct BTN_Desc_t {
   McuBtn_Handle_t handle; /* handle of button pin */
 } BTN_Desc_t;
 
-static BTN_Desc_t BTN_Infos[1]; /* only for wheel-center button */
+static BTN_Desc_t BTN_Info_wheel_center; /* only for wheel-center button */
 
 bool BTN_IsPressed(BTN_Buttons_e btn) {
   assert(btn<BTN_NOF_BUTTONS);
-  return McuBtn_IsOn(BTN_Infos[btn].handle);
+  return McuBtn_IsOn(BTN_Info_wheel_center.handle);
 }
 
 uint32_t BTN_GetButtons(void) {
@@ -85,7 +85,7 @@ static uint8_t PrintStatus(McuShell_ConstStdIOType *io) {
   uint8_t buf[64];
 
   McuShell_SendStatusStr((const unsigned char*)"button", (const unsigned char*)"button status\r\n", io->stdOut);
-  McuBtn_GetPinStatusString(BTN_Infos[BTN_WHEEL_CENTER].handle, buf, sizeof(buf));
+  McuBtn_GetPinStatusString(BTN_Info_wheel_center.handle, buf, sizeof(buf));
   McuUtility_strcat(buf, sizeof(buf), (unsigned char*)"\r\n");
   McuShell_SendStatusStr((const unsigned char*)"  wheel-center", (const unsigned char*)buf, io->stdOut);
   return ERR_OK;
@@ -110,9 +110,7 @@ uint8_t BTN_ParseCommand(const uint8_t *cmd, bool *handled, McuShell_ConstStdIOT
 #endif /* PL_CONFIG_USE_SHELL */
 
 void BTN_Deinit(void) {
-  for(int i=0; i<sizeof(BTN_Infos)/sizeof(BTN_Infos[0]); i++) {
-    BTN_Infos[i].handle = McuBtn_DeinitButton(BTN_Infos[i].handle);
-  }
+  BTN_Info_wheel_center.handle = McuBtn_DeinitButton(BTN_Info_wheel_center.handle);
 }
 
 void BTN_Init(void) {
@@ -124,7 +122,7 @@ void BTN_Init(void) {
 
   btnConfig.hw.pin = BUTTONS_PINS_WHEEL_CENTER_PIN;
   btnConfig.hw.pull = McuGPIO_PULL_UP;
-  BTN_Infos[BTN_WHEEL_CENTER].handle = McuBtn_InitButton(&btnConfig);
+  BTN_Info_wheel_center.handle = McuBtn_InitButton(&btnConfig);
 
   #if PL_CONFIG_USE_BUTTONS_IRQ
     gpio_set_irq_enabled_with_callback(BUTTONS_PINS_WHEEL_CENTER_PIN, GPIO_IRQ_EDGE_FALL, true, &gpio_IsrCallback);
