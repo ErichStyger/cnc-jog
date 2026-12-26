@@ -3,5 +3,5 @@
 	(lib (name "McuOnEclipse") (type "KiCad") (uri "${MCUONECLIPSE}/footprints") (options "") (descr ""))
 	(lib (name "Rotary") (type "KiCad") (uri "${KIPRJMOD}/library/bourns.pretty") (options "") (descr ""))
 	(lib (name "Ano-5001") (type "KiCad") (uri "${KIPRJMOD}/library-ANO-5001/Adafruit_ANO_5001.pretty") (options "") (descr ""))
-	(lib (name "marbastlib") (type "KiCad") (uri "${KIPRJMOD}/library/marbastlib-mx.pretty") (options "") (descr ""))
+	(lib (name "marbastlib") (type "KiCad") (uri "${KIPRJMOD}/library-marbastlib/footprints/marbastlib-mx.pretty") (options "") (descr ""))
 )

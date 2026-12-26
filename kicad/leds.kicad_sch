@@ -15415,7 +15415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "marbastlib:LED_MX_6028R"
+		(property "Footprint" "PCM_marbastlib-mx:LED_MX_6028R"
 			(at 116.84 91.44 0)
 			(hide yes)
 			(show_name no)
