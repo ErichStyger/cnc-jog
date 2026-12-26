@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "CNC-Jog")
-		(date "2026-12-02")
-		(rev "v0.1")
+		(date "2026-12-26")
+		(rev "v0.3")
 		(company "Hochschule Luzern")
 		(comment 1 "Erich Styger")
 	)
@@ -467,6 +467,412 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:RotaryEncoder_Switch_MP"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RotaryEncoder_Switch_MP"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -3.81 4.064 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin"
+				(at 0 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "rotary switch encoder switch push button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "RotaryEncoder*Switch*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_MP_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -3.81 2.54) (xy -3.81 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0) (xy -3.81 -1.016) (xy -3.302 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -3.81 -2.54) (xy -3.81 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.318 0) (xy -3.81 0) (xy -3.81 1.016) (xy -3.302 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.778) (xy -0.635 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.381 0)
+					(radius 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.381 -1.778) (xy -0.381 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.381 -2.794)
+					(mid -3.0988 -0.0635)
+					(end -0.381 2.667)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 1.778) (xy -0.127 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 2.921) (xy -0.508 2.667) (xy 0.127 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -3.048) (xy -0.508 -2.794) (xy 0.127 -2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.016) (xy 3.81 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 3.429 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 -1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 4.318 2.54) (xy 4.318 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 4.318 -2.54) (xy 4.318 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_MP_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1087,250 +1493,6 @@
 						(effects
 							(font
 								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ano-5001:Adafruit_ANO_5001"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.75)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW"
-				(at 0 16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Adafruit_ANO_5001"
-				(at 0 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Adafruit_ANO_5001:Adafruit_ANO_5001"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://learn.adafruit.com/ano-rotary-encoder/pinouts"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "ANO navigation encoder with five buttons and two separate commons, Adafruit 5001"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Adafruit_ANO_5001_0_1"
-				(rectangle
-					(start -16.51 12.7)
-					(end 16.51 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -16.51 1.27) (xy 16.51 1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type dash)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Adafruit_ANO_5001_1_1"
-				(pin passive line
-					(at -19.05 7.62 0)
-					(length 2.54)
-					(name "COM_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "COM_A"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -5.08 0)
-					(length 2.54)
-					(name "COM_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "COM_B"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 10.16 180)
-					(length 2.54)
-					(name "ENC_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 7.62 180)
-					(length 2.54)
-					(name "ENC_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 5.08 180)
-					(length 2.54)
-					(name "CENTER"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 -2.54 180)
-					(length 2.54)
-					(name "DOWN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 -5.08 180)
-					(length 2.54)
-					(name "RIGHT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 -7.62 180)
-					(length 2.54)
-					(name "UP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 -10.16 180)
-					(length 2.54)
-					(name "LEFT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S5"
-						(effects
-							(font
-								(size 1.016 1.016)
 							)
 						)
 					)
@@ -2217,16 +2379,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 142.24) (xy 231.14 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15e2d28d-52b7-42ad-abbc-42b413873a2b")
-	)
-	(wire
-		(pts
 			(xy 54.61 29.21) (xy 59.69 29.21)
 		)
 		(stroke
@@ -2234,6 +2386,16 @@
 			(type default)
 		)
 		(uuid "1c527af7-d774-460a-b723-95758755a932")
+	)
+	(wire
+		(pts
+			(xy 228.6 132.08) (xy 226.06 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d5c966e-80d5-4b62-9107-5eac0c4cc4e0")
 	)
 	(wire
 		(pts
@@ -2324,16 +2486,6 @@
 			(type default)
 		)
 		(uuid "2986509c-741f-463b-a722-348126b07823")
-	)
-	(wire
-		(pts
-			(xy 196.85 139.7) (xy 231.14 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c9129ea-f2d3-4f00-ae5b-fe062fa36b01")
 	)
 	(wire
 		(pts
@@ -2437,16 +2589,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 132.08) (xy 209.55 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c0bb29c-aa66-4d01-a919-603df1814b3e")
-	)
-	(wire
-		(pts
 			(xy 190.5 22.86) (xy 195.58 22.86)
 		)
 		(stroke
@@ -2534,6 +2676,16 @@
 			(type default)
 		)
 		(uuid "44c67f62-e8a3-40c4-8680-01072647e591")
+	)
+	(wire
+		(pts
+			(xy 222.25 134.62) (xy 228.6 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "455fdb93-7c84-430e-942f-7c995e71fc58")
 	)
 	(wire
 		(pts
@@ -2737,16 +2889,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 134.62) (xy 231.14 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71f9ccbf-7007-4301-87e9-7143e9350c3c")
-	)
-	(wire
-		(pts
 			(xy 147.32 22.86) (xy 152.4 22.86)
 		)
 		(stroke
@@ -2797,6 +2939,26 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 129.54) (xy 228.6 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a793f1-7d6b-4d7c-b4b0-d8a777f17752")
+	)
+	(wire
+		(pts
+			(xy 243.84 129.54) (xy 251.46 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80ff7f5b-5629-4298-bc05-88b78ed4565e")
+	)
+	(wire
+		(pts
 			(xy 203.2 87.63) (xy 209.55 87.63)
 		)
 		(stroke
@@ -2824,6 +2986,16 @@
 			(type default)
 		)
 		(uuid "8855e14e-ae89-4a42-9ef4-973df53612fa")
+	)
+	(wire
+		(pts
+			(xy 226.06 132.08) (xy 226.06 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88cef5d8-b6d2-47da-82c5-0d74e76222a1")
 	)
 	(wire
 		(pts
@@ -3057,16 +3229,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 132.08) (xy 196.85 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af799ee1-796f-41e5-a2e3-8124b3ccada0")
-	)
-	(wire
-		(pts
 			(xy 143.51 132.08) (xy 143.51 133.35)
 		)
 		(stroke
@@ -3074,16 +3236,6 @@
 			(type default)
 		)
 		(uuid "af7af1b3-29be-4dfe-bec6-872018224d38")
-	)
-	(wire
-		(pts
-			(xy 222.25 132.08) (xy 222.25 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b39e6b59-0d7d-47e1-ba0d-91be4d219ea5")
 	)
 	(wire
 		(pts
@@ -3197,16 +3349,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 137.16) (xy 231.14 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d12cdf6e-280c-4d39-9adf-43a23b019c22")
-	)
-	(wire
-		(pts
 			(xy 66.04 163.83) (xy 81.28 163.83)
 		)
 		(stroke
@@ -3244,16 +3386,6 @@
 			(type default)
 		)
 		(uuid "d55f8c2c-2768-48b5-bd73-c6bb34f20097")
-	)
-	(wire
-		(pts
-			(xy 184.15 132.08) (xy 184.15 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da437bbb-19a7-4f80-a1bb-c2dfb5e9cb9e")
 	)
 	(wire
 		(pts
@@ -3922,7 +4054,7 @@
 	)
 	(global_label "Col_0"
 		(shape output)
-		(at 184.15 124.46 90)
+		(at 251.46 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3932,29 +4064,7 @@
 		)
 		(uuid "2d8b339f-ba03-4f53-ba9b-f6b303874282")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 116.2135 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Col_3"
-		(shape output)
-		(at 222.25 124.46 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "38fbbe93-fd37-46bf-92ff-63c22cafbc07")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.25 116.2135 90)
+			(at 259.7065 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4030,31 +4140,9 @@
 			)
 		)
 	)
-	(global_label "Col_1"
-		(shape output)
-		(at 196.85 124.46 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3fa52e32-6ee9-4b2e-8a4f-59aae3479f92")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.85 116.2135 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Wheel_Enc_B"
 		(shape output)
-		(at 231.14 154.94 180)
+		(at 222.25 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4064,7 +4152,7 @@
 		)
 		(uuid "5f9c1137-d29c-435f-875e-1a51196304d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.1202 154.94 0)
+			(at 207.2302 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4119,7 +4207,7 @@
 	)
 	(global_label "Row_3"
 		(shape input)
-		(at 269.24 139.7 0)
+		(at 251.46 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4129,7 +4217,7 @@
 		)
 		(uuid "743a6985-8588-4ebb-b411-1b798abf9326")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.1518 139.7 0)
+			(at 260.3718 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4161,53 +4249,9 @@
 			)
 		)
 	)
-	(global_label "Wheel_Center"
-		(shape output)
-		(at 231.14 149.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "854a3abd-295b-461c-b09b-f2b68024d78b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.6363 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Col_2"
-		(shape output)
-		(at 209.55 124.46 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "89567f4f-f687-4bf2-b974-3e48310123c9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.55 116.2135 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Wheel_Enc_A"
 		(shape output)
-		(at 231.14 152.4 180)
+		(at 222.25 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4217,7 +4261,7 @@
 		)
 		(uuid "8bf8179f-8156-4206-815d-a4c0594c3399")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.3016 152.4 0)
+			(at 207.4116 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4706,94 +4750,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148")
-		(at 222.25 128.27 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "12136537-ae8c-4cf2-b273-39145101a59d")
-		(property "Reference" "D14"
-			(at 224.79 126.9999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 224.79 129.5399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 222.25 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 222.25 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 222.25 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 222.25 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 222.25 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "41b5d190-a452-489d-bf5a-17be2f24027f")
-		)
-		(pin "1"
-			(uuid "37ce514e-58c0-404e-93a8-8af305374b97")
-		)
-		(instances
-			(project "cnc-jog"
-				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 59.69 29.21 0)
 		(unit 1)
@@ -5052,6 +5008,86 @@
 			(project "cnc-jog"
 				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
 					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:RotaryEncoder_Switch_MP")
+		(at 236.22 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c43c560-2ad2-4451-bea2-720a13027be5")
+		(property "Reference" "SW1"
+			(at 236.22 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Bourns-PEC11-4215F-S24"
+			(at 236.22 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rotary:Bourns_PEC11-4215F-S24"
+			(at 232.41 128.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 236.22 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "C"
+			(uuid "4819ce34-0322-44a8-a4ab-a8f1e22cb5d8")
+		)
+		(pin "A"
+			(uuid "7e725883-9a54-4773-962c-380bdcb583e0")
+		)
+		(pin "S1"
+			(uuid "c1642709-63cf-47fe-9e02-199d2cd22c75")
+		)
+		(pin "S2"
+			(uuid "13c90690-73fa-4c55-bf64-9d5d16fe8a77")
+		)
+		(pin "MP"
+			(uuid "ff0c744e-88f9-4088-b1d0-0cde28017ba3")
+		)
+		(pin "B"
+			(uuid "e1744203-b126-43a1-8d17-03b13386c71f")
+		)
+		(instances
+			(project ""
+				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -6730,94 +6766,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148")
-		(at 209.55 128.27 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35146458-b6f7-4a29-92b0-c44b6fedea55")
-		(property "Reference" "D15"
-			(at 212.09 126.9999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 212.09 129.5399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 209.55 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 209.55 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 209.55 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 209.55 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 209.55 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "52666639-3a12-4ca1-95c9-0df8aeaca937")
-		)
-		(pin "1"
-			(uuid "07cb7cfc-aeb6-45e6-94f8-e6c407f95515")
-		)
-		(instances
-			(project "cnc-jog"
-				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 73.66 78.74 0)
 		(unit 1)
@@ -7388,6 +7336,72 @@
 			(project "cnc-jog"
 				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.22 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cf76c4f-a79d-4121-b7db-dacca1bb4adb")
+		(property "Reference" "#PWR0100"
+			(at 236.22 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 144.1434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "29b2f1f1-9f80-479d-8c63-4bf993aaf63b")
+		)
+		(instances
+			(project "cnc-jog"
+				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -8069,94 +8083,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148")
-		(at 196.85 128.27 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "59921a3e-b313-4a50-bd86-b0b64ce4bc16")
-		(property "Reference" "D16"
-			(at 199.39 126.9999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 199.39 129.5399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 196.85 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 196.85 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 196.85 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 196.85 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 196.85 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f59db264-e573-4c2a-8a95-118abbf3f9c3")
-		)
-		(pin "1"
-			(uuid "016f4800-092e-42ff-be74-b433345b56f2")
-		)
-		(instances
-			(project "cnc-jog"
-				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 97.79 99.06 0)
 		(unit 1)
@@ -8283,104 +8209,6 @@
 			(project "cnc-jog"
 				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
 					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ano-5001:Adafruit_ANO_5001")
-		(at 250.19 144.78 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5de9b3f1-9a74-4eb0-9213-d7bce9d00ac3")
-		(property "Reference" "SW2"
-			(at 250.19 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Adafruit_ANO_5001"
-			(at 250.19 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Ano-5001:Adafruit_ANO_5001"
-			(at 250.19 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://learn.adafruit.com/ano-rotary-encoder/pinouts"
-			(at 250.19 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "ANO navigation encoder with five buttons and two separate commons, Adafruit 5001"
-			(at 250.19 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "mouser#" "485-5001"
-			(at 250.19 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "COM_B"
-			(uuid "49e52d87-8def-4adc-b9cc-1c760397fc6d")
-		)
-		(pin "COM_A"
-			(uuid "7bde49a0-c5f3-4748-a267-5fed116785fb")
-		)
-		(pin "S4"
-			(uuid "87176684-fcf6-4d2d-bf2d-f829f073226e")
-		)
-		(pin "S5"
-			(uuid "464b559f-4c89-43d7-9f58-07e7d9c49924")
-		)
-		(pin "A"
-			(uuid "268f63ad-861a-4b39-b5d4-315d4a02acca")
-		)
-		(pin "S3"
-			(uuid "b9117d2c-f537-45ca-a243-cb4f52e83f51")
-		)
-		(pin "S2"
-			(uuid "8d5f9bac-b302-43ad-9761-27483bf4d707")
-		)
-		(pin "S1"
-			(uuid "75097bc7-32c9-457f-9fc2-0f9e16d5c265")
-		)
-		(pin "B"
-			(uuid "e05902d3-3eb0-4a9b-ba2d-009d09cea1a6")
-		)
-		(instances
-			(project ""
-				(path "/735de164-06f4-49f6-b440-c4eb88d63d32/7b88fe14-700a-4cb1-80b1-4d7ade41df91"
-					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -10874,34 +10702,31 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 184.15 128.27 90)
+		(at 247.65 134.62 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a979cc2e-0565-4b83-b881-ecf26f9a3925")
 		(property "Reference" "D17"
-			(at 186.69 126.9999 90)
+			(at 248.158 141.224 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
-			(at 186.69 129.5399 90)
+			(at 247.904 138.938 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 184.15 128.27 0)
+			(at 247.65 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10910,7 +10735,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 184.15 128.27 0)
+			(at 247.65 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10919,7 +10744,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 184.15 128.27 0)
+			(at 247.65 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10928,7 +10753,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 184.15 128.27 0)
+			(at 247.65 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10937,7 +10762,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 184.15 128.27 0)
+			(at 247.65 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13201,7 +13026,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 269.24 152.4 0)
+		(at 226.06 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13210,7 +13035,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8ecd799-811d-4745-ae43-a58b6fe1c7b6")
 		(property "Reference" "#PWR049"
-			(at 269.24 158.75 0)
+			(at 226.06 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13219,7 +13044,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 269.24 156.8434 0)
+			(at 226.06 141.6034 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13227,7 +13052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 269.24 152.4 0)
+			(at 226.06 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13236,7 +13061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 152.4 0)
+			(at 226.06 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13245,7 +13070,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 269.24 152.4 0)
+			(at 226.06 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
