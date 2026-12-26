@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "CNC-Jog")
-		(date "2026-12-23")
-		(rev "v0.2")
+		(date "2026-12-26")
+		(rev "v0.3")
 		(company "Hochschule Luzern")
 		(comment 1 "Erich Styger")
 	)
@@ -5092,7 +5092,7 @@
 		)
 		(uuid "9fc95580-813a-4dd5-b007-56b6362113be")
 	)
-	(text_box "Open:\n- PCB Ränder etwas kleiner\n- 2 additional mounting holes\n- new rotary encoder"
+	(text_box "Open:\n- tbd"
 		(exclude_from_sim no)
 		(at 19.177 36.068 0)
 		(size 42.291 17.78)
