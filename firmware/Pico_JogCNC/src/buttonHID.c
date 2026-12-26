@@ -85,7 +85,7 @@ void ButtonHID_SendHidKey(buttonHidCode_t hid, bool pressed) {
     return;
   }
   if (hid.key!=HID_KEY_NONE) {
-    McuLog_trace("sending HID: '%s', %s", hid.txt, pressed?"pressed":"released");
+    //McuLog_trace("sending HID: '%s', %s", hid.txt, pressed?"pressed":"released");
     if (pressed) {
       keycode[0] = hid.key;
       (void)tud_hid_keyboard_report(0, hid.modifier, keycode); /* key press with optional modifier */
